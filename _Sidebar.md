@@ -1,7 +1,7 @@
 ## Colleges
-[](https://github.com/GiovanniKaaijk/weekly-nerd-1920/wiki/ES2020)
-[Sanne 't hoofd - microinteracties](https://github.com/GiovanniKaaijk/weekly-nerd-1920/wiki/ES2020)
-[Funda](https://github.com/GiovanniKaaijk/weekly-nerd-1920/wiki/ES2020)
+[Hidde de Vries - W3C](https://github.com/GiovanniKaaijk/weekly-nerd-1920/wiki/Hidde-de-Vries---W3C)
+[Sanne 't hoofd - microinteracties](https://github.com/GiovanniKaaijk/weekly-nerd-1920/wiki/Sanne---W3C)
+[Funda - workshop](https://github.com/GiovanniKaaijk/weekly-nerd-1920/wiki/funda---workshop)
 
 ## Artikelen
 [ES2020](https://github.com/GiovanniKaaijk/weekly-nerd-1920/wiki/ES2020)
