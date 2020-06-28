@@ -1,6 +1,6 @@
 ## Colleges
 - [Hidde de Vries - W3C](https://github.com/GiovanniKaaijk/weekly-nerd-1920/wiki/Hidde-de-Vries---W3C)
-- [Sanne 't hoofd - microinteracties](https://github.com/GiovanniKaaijk/weekly-nerd-1920/wiki/Sanne---W3C)
+- [Sanne 't hoofd - microinteracties](https://github.com/GiovanniKaaijk/weekly-nerd-1920/wiki/Sanne-'t-Hooft---Microinteracties)
 - [Funda - workshop](https://github.com/GiovanniKaaijk/weekly-nerd-1920/wiki/funda---workshop)
 
 ## Artikelen
