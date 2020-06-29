@@ -92,9 +92,9 @@ app.get('/:name', async (req, res) => {
 Je zou de .then chain ook kunnen vervangen voor een promise of een try catch, dit ligt puur aan persoonlijke voorkeur.
 
 ## Het eindresultaat
-Wanneer wij nu de server aan zetten via `node server.js`, kunnen wij vanaf de front-end een fetch doen naar `localhost:3000/gio` om de data uit de database te verkrijgen. 
+Wanneer wij nu de server aan zetten via `node server.js`, kunnen wij vanaf de front-end een fetch doen naar `localhost:3000/Giovanni` om de data uit de database te verkrijgen. 
 ```js
- fetch('localhost:3000/gio')
+ fetch('localhost:3000/Giovanni')
     .then(res => res.json())
     .then(res => console.log(res))
 ```
