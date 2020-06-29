@@ -5,4 +5,4 @@
 
 ## Artikelen
 - [ES2020](https://github.com/GiovanniKaaijk/weekly-nerd-1920/wiki/ES2020)
-- [Create your own API endpoint](https://github.com/GiovanniKaaijk/weekly-nerd-1920/wiki/How-to-create-your-own-API-endpoint)
+- [Maak je eigen API endpoint](https://github.com/GiovanniKaaijk/weekly-nerd-1920/wiki/How-to-create-your-own-API-endpoint)
