@@ -1,1 +1,5 @@
 Het maken van een email template met HTML is anders dan het maken van een webpagina. Email clients lopen een stuk achter in de ontwikkeling en veel functionaliteiten worden nog niet ondersteund. In dit artikel bespreek ik de Do's en Don'ts voor het maken van een email template, ook kan je na het lezen van dit artikel een eigen template maken.
+
+## Typografie
+
+Bij het maken is het vaak verleidelijk om een custom font te gebruiken, vaak wil je dezelfde look and feel behouden binnen je email zodat klanten de stijl herkennen. Toch moet je het gebruik van aangepaste lettertypen vermijden. Aangepaste lettertypestapels worden momenteel niet ondersteund door de meest populaire e-mailclients, dus het is belangrijk om alleen websafe lettertypen te gebruiken. Voor het maken van een email template kan je Arial Black, Lucinda Grande, Tahoma, Trebuchet, Verdana, Georgia, Palatino, Times New Roman, Courier New, Courier en Impact gebruiken.
