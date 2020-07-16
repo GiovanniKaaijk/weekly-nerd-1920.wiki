@@ -16,6 +16,10 @@ Sommige CSS properties die in de browser werken, werken niet in de email clients
 
 ![image](https://user-images.githubusercontent.com/43671292/87645500-dc42dc80-c74d-11ea-81da-422846fc94ba.png)
 
+## Content first
+
+Zorg ervoor dat de content op zich altijd al voldoende is voor je nieuwsbrief. Afbeeldingen moeten hier enkel iets aan toevoegen, maar deze mogen niet noodzakelijk zijn. Wanneer iemand een email in zijn client binnenkrijgt, zullen de afbeeldingen vaak niet ingeladen zijn. Pas wanneer de gebruiker toestemming geeft om de afbeeldingen te downloaden zal dit gebeuren. Een grote fout die vaak gemaakt wordt is om een afbeelding als button te gebruiken, omdat je zo meer mogelijkheden hebt voor stijling, doe dit nooit! Op deze manier zal de button pas zichtbaar zijn wanneer de afbeeldingen gedownload worden, wat soms niet gebeurt.
+ 
 ## Zelf een template maken
 
 Om het maken van een email template goed te begrijpen, zullen we nu de volgende template gaan maken. Hierbij zal stap voor stap uitgelegd worden hoe je dit in elkaar zet.
